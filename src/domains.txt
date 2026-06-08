@@ -1,0 +1,10 @@
+# ping-monitor 测试域名列表
+# 空行和 # 开头的行会被跳过
+
+google.com
+github.com
+baidu.com
+
+# 这是一个注释
+cloudflare.com
+this-domain-does-not-exist-12345.com
