@@ -1,0 +1,9 @@
+# Ping monitor test domains
+google.com
+baidu.com
+
+github.com
+cloudflare.com
+
+# This domain should fail in normal network
+nonexistent.invalid.domain.test
